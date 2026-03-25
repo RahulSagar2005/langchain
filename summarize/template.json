@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "paper_input",
+        "style_input",
+        "length_input"
+    ],
+    "input_types": {},
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nYou are an AI researcher and educator.\n\nExplain the research paper titled \"{paper_input}\" in a {style_input} manner.\nThe explanation length should be {length_input}.\n\nInclude:\n- The main idea of the paper\n- Why it was important\n- High-level intuition (no hallucinated equations)\n- Simple analogies where helpful\n\nIf exact technical details are unavailable, explain the concept at a high level\ninstead of repeating the title.\n\nDo NOT repeat the title alone.\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
